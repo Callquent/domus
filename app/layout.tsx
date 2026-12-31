@@ -8,8 +8,8 @@ export const metadata: Metadata = {
   title: "Tache ménagère",
   description: "Suivi des tâches ménagères",
   icons: {
-    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
-    apple: "/icon-180.png",
+    icon: [{ url: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/favicon.svg`, type: "image/svg+xml" }],
+    apple: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/icon-180.png`,
   },
 };
 

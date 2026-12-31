@@ -85,7 +85,7 @@ export default function Home() {
   return (
     <main className="page">
       <header className="head">
-        <img src="/logo.svg" alt="" width={48} height={48} />
+        <img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/logo.svg`} alt="" width={48} height={48} />
         <h1>Tache ménagère</h1>
       </header>
 
