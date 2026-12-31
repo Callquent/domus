@@ -1,4 +1,4 @@
-import Icon from "@/components/Icon";
+import Icon from "@/components/ui/Icons";
 import { Task, daysUntilDue, dueLabel, isWeekly, lastDoneLabel, repeatLabel, taskWhere } from "@/lib/tasks";
 
 interface Props {

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque } from "next/font/google";
-import "./globals.css";
+import "@/styles/globals.css";
 
 const font = Bricolage_Grotesque({ subsets: ["latin"] });
 

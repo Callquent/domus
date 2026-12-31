@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Icon, { ICON_NAMES } from "@/components/Icon";
+import Icon, { ICON_NAMES } from "@/components/ui/Icons";
 import { useSubCategories } from "@/hooks/useSubCategories";
 import { suggestIcon } from "@/lib/icon-keywords";
 import {

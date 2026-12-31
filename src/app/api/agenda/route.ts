@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { prisma } from "@/lib/prisma";
+import { prisma } from "@/lib/db";
 import { agendaEvents, parseRange } from "@/lib/agenda-feed";
 import type { Task } from "@/lib/tasks";
 

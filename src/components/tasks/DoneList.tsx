@@ -1,6 +1,6 @@
 "use client";
 
-import Icon from "@/components/Icon";
+import Icon from "@/components/ui/Icons";
 import { TaskLogEntry } from "@/hooks/useLogs";
 import { Task, capitalize, dayKey, startOfDayDate, taskWhere } from "@/lib/tasks";
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import Icon from "@/components/Icon";
+import Icon from "@/components/ui/Icons";
 import { useLogs } from "@/hooks/useLogs";
 import {
   Task,

@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Calendar from "@/components/Calendar";
-import DoneList from "@/components/DoneList";
-import TaskCard from "@/components/TaskCard";
-import TaskForm from "@/components/TaskForm";
+import Calendar from "@/components/tasks/Calendar";
+import DoneList from "@/components/tasks/DoneList";
+import TaskCard from "@/components/tasks/TaskCard";
+import TaskForm from "@/components/tasks/TaskForm";
 import { useLogs } from "@/hooks/useLogs";
 import { useTasks } from "@/hooks/useTasks";
 import {
