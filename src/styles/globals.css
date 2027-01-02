@@ -3,7 +3,7 @@
   --surface: #ffffff;
   --ink: #1b2a30;
   --muted: #5d7079;
-  --teal: #2f6b52;
+  --teal: #7b4b94;
   --glove: #f2c14e;
   --late: #c0392b;
   --line: #d5dee2;
@@ -39,7 +39,7 @@ body { margin: 0; background: var(--bg); color: var(--ink); }
 }
 .btn:focus-visible, input:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
 .btn--primary { background: var(--teal); color: #fff; }
-.btn--primary:hover { background: #245641; }
+.btn--primary:hover { background: #623a77; }
 .btn:disabled { opacity: .45; cursor: not-allowed; }
 .btn--ghost { background: transparent; color: var(--muted); }
 .btn--ghost:hover { color: var(--late); }
@@ -78,7 +78,7 @@ body { margin: 0; background: var(--bg); color: var(--ink); }
 .cat {
   display: flex; flex-direction: column; align-items: center; gap: .35rem;
   padding: .9rem .5rem; background: #fff; color: var(--teal); font: inherit;
-  border: 1.5px solid #b9d3c6; border-radius: 12px; cursor: pointer; text-align: center;
+  border: 1.5px solid #c9bbd1; border-radius: 12px; cursor: pointer; text-align: center;
 }
 .cat svg { flex: none; }
 .cat:hover { border-color: var(--teal); }
@@ -130,7 +130,7 @@ body { margin: 0; background: var(--bg); color: var(--ink); }
 .chips { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1rem; }
 .chip {
   font: inherit; font-size: .9rem; padding: .3rem .85rem; border-radius: 999px;
-  border: 1.5px solid #b9d3c6; background: #fff; color: var(--teal); cursor: pointer;
+  border: 1.5px solid #c9bbd1; background: #fff; color: var(--teal); cursor: pointer;
 }
 .chip.is-active { background: var(--teal); border-color: var(--teal); color: #fff; }
 
